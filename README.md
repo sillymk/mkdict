@@ -30,8 +30,16 @@ Supported dictionaries:
 - Oxford
 - Other MDict-compatible dictionaries
 
-Installation:
-Copy the MDD files into your mkdict dictionary folder.
+### How to Import Downloaded MDD Files
+
+1. Download the MDD folder or MDD files.
+2. Save them anywhere on your computer. You can keep them in any folder you prefer.
+3. Open **mkdict → Settings → Choose Folder**.
+4. Click **Choose Folder** to select a folder containing your MDD files, or **Choose .mdx Files** to select individual MDD files.
+5. Click **Reload Dictionaries** to add the dictionary resources to your library.
+
+You don't need to move the MDD files into a specific mkdict folder. You can store them anywhere on your computer and choose their location directly from Settings.
+
 
 ## How to use
 
