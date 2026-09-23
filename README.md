@@ -24,7 +24,7 @@ Download the latest version from the [**Releases**](../../releases) page.
 This library contains MDD files used by dictionary data.
 
 Download:
-🔗 [https://...](https://drive.google.com/drive/folders/1835W08aPFdQ-9nZD_k4ivrso_POgS-fn?usp=drive_link)
+🔗 [Download the link](https://drive.google.com/drive/folders/1_dqfL43oFgbHBl2GUVbh9DSYXGi-CDa_)
 
 Supported dictionaries:
 - Oxford
