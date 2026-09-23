@@ -20,6 +20,18 @@ Download the latest version from the [**Releases**](../../releases) page.
 | Linux    | `.AppImage`       | x64                   |
 
 ---
+## Additional dictionary resources for mkdict.
+This library contains MDD files used by dictionary data.
+
+Download:
+🔗 [https://...](https://drive.google.com/drive/folders/1835W08aPFdQ-9nZD_k4ivrso_POgS-fn?usp=drive_link)
+
+Supported dictionaries:
+- Oxford
+- Other MDict-compatible dictionaries
+
+Installation:
+Copy the MDD files into your mkdict dictionary folder.
 
 ## How to use
 
